@@ -1,0 +1,7 @@
+myshop/
+ ┣ pages/
+ ┃ ┣ index.js
+ ┃ ┗ api/
+ ┃    ┗ hello.js
+ ┣ package.json
+ ┗ README.md
